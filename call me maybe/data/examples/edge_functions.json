@@ -1,0 +1,47 @@
+[
+  {
+    "name": "fn_add_numbers",
+    "description": "Add two numbers together and return their sum.",
+    "parameters": {"a": {"type": "number"}, "b": {"type": "number"}},
+    "returns": {"type": "number"}
+  },
+  {
+    "name": "fn_greet",
+    "description": "Generate a greeting message for a person by name.",
+    "parameters": {"name": {"type": "string"}},
+    "returns": {"type": "string"}
+  },
+  {
+    "name": "fn_reverse_string",
+    "description": "Reverse a string and return the reversed result.",
+    "parameters": {"s": {"type": "string"}},
+    "returns": {"type": "string"}
+  },
+  {
+    "name": "fn_is_even",
+    "description": "Check whether an integer is even.",
+    "parameters": {"n": {"type": "integer"}},
+    "returns": {"type": "boolean"}
+  },
+  {
+    "name": "fn_set_debug_mode",
+    "description": "Turn debug mode on or off.",
+    "parameters": {"enabled": {"type": "boolean"}},
+    "returns": {"type": "string"}
+  },
+  {
+    "name": "fn_update_firmware",
+    "description": "Install a firmware version on a device.",
+    "parameters": {
+      "device_id": {"type": "string"},
+      "version": {"type": "string", "enum": ["stable", "beta", "nightly"]}
+    },
+    "returns": {"type": "boolean"}
+  },
+  {
+    "name": "fn_read_file",
+    "description": "Read a file and return its content.",
+    "parameters": {"path": {"type": "string"}, "encoding": {"type": "string"}},
+    "returns": {"type": "string"}
+  }
+]

@@ -1,0 +1,15 @@
+[
+  {"prompt": "Reverse the string ''"},
+  {"prompt": "Greet \"Bob\" the \\ builder"},
+  {"prompt": "Greet José 😀"},
+  {"prompt": "What is the sum of 123456789012345678901234567890 and 1e400?"},
+  {"prompt": "Add -0.5 and -1.25"},
+  {"prompt": "What is the sum of 'apple' and 'banana'?"},
+  {"prompt": "Is 1000000 even?"},
+  {"prompt": "Turn off debug mode"},
+  {"prompt": "Install the beta firmware on device AX-42"},
+  {"prompt": "Read C:\\Users\\john\\config.ini in utf-8"},
+  {"prompt": "What is the weather in Paris?"},
+  {"prompt": ""},
+  {"prompt": "Line one\nline two: reverse 'abc'"}
+]

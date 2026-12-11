@@ -1,0 +1,31 @@
+[project]
+name = "call-me-maybe"
+version = "1.0.0"
+description = "Function calling with a small LLM through constrained decoding"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.26",
+    "pydantic>=2.7",
+    "llm-sdk",
+]
+
+[dependency-groups]
+dev = [
+    "flake8>=7.0",
+    "mypy>=1.10",
+    "pytest>=8.0",
+]
+
+[tool.uv.sources]
+llm-sdk = { path = "llm_sdk" }
+
+[tool.mypy]
+python_version = "3.10"
+# llm_sdk is provided by the subject: it is not ours to type-check.
+exclude = "^(llm_sdk|moulinette|\\.venv)/"
+
+[[tool.mypy.overrides]]
+module = ["llm_sdk", "llm_sdk.*"]
+ignore_missing_imports = true
+follow_imports = "skip"
